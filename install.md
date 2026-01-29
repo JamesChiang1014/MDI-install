@@ -34,3 +34,7 @@
     
 12. **use workshop to check service**
    - https://catalog.us-east-1.prod.workshops.aws/workshops/6658b6c2-55a1-4ecd-8717-469e94472c6b/en-US/usecases/medicaltranslator
+
+13. **related document**
+   - https://amzn-chn.feishu.cn/docx/GqzFdGS1Wov4TlxtwJWcPfgDnxh
+     
